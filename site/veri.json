@@ -1,0 +1,16 @@
+{
+  "onay_kanali": 1506695648626475048,
+  "log_kanali": null,
+  "yetkili_rol": null,
+  "platformlar": {
+    "YouTube": "YouTube Abone",
+    "Twitch": "Twitch Abone",
+    "Genel": "Abone",
+    "youtube": "Vatandaş"
+  },
+  "istatistik": {
+    "onaylanan": 4,
+    "reddedilen": 0
+  },
+  "abone_rol": 1501952528764375191
+}
